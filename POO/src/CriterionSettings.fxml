@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CriterionSettingsController">
+   <children>
+      <BorderPane prefHeight="401.0" prefWidth="600.0">
+         <top>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Paramètrage des critères" BorderPane.alignment="CENTER">
+               <font>
+                  <Font size="30.0" />
+               </font>
+            </Text>
+         </top>
+         <center>
+            <VBox prefHeight="200.0" prefWidth="100.0" BorderPane.alignment="CENTER">
+               <children>
+                  <VBox prefHeight="200.0" prefWidth="515.0">
+                     <children>
+                        <Label text="Importance du genre souhaité" />
+                        <Slider fx:id="impGender" majorTickUnit="1.0" max="5.0" min="1.0" minorTickCount="0" prefHeight="42.0" prefWidth="560.0" showTickLabels="true" showTickMarks="true" snapToTicks="true" />
+                     </children>
+                  </VBox>
+                  <VBox prefHeight="200.0" prefWidth="515.0">
+                     <children>
+                        <Label text="Importance des hobbies" />
+                        <Slider fx:id="impHobbies" majorTickUnit="1.0" max="5.0" min="1.0" minorTickCount="0" prefHeight="42.0" prefWidth="560.0" showTickLabels="true" showTickMarks="true" snapToTicks="true" />
+                     </children>
+                  </VBox>
+                  <VBox prefHeight="200.0" prefWidth="515.0">
+                     <children>
+                        <Label text="Importance écart d'âge" />
+                        <Slider fx:id="impAge" majorTickUnit="1.0" max="5.0" min="1.0" minorTickCount="0" prefHeight="42.0" prefWidth="560.0" showTickLabels="true" showTickMarks="true" snapToTicks="true" />
+                     </children>
+                  </VBox>
+                  <VBox prefHeight="200.0" prefWidth="515.0">
+                     <children>
+                        <Label text="Importance du régime alimentaire" />
+                        <Slider fx:id="impFood" majorTickUnit="1.0" max="5.0" min="1.0" minorTickCount="0" prefHeight="42.0" prefWidth="560.0" showTickLabels="true" showTickMarks="true" snapToTicks="true" />
+                     </children>
+                  </VBox>
+                  <VBox prefHeight="200.0" prefWidth="515.0">
+                     <children>
+                        <Label text="Importance des allergies aux animaux" />
+                        <Slider fx:id="impAnimal" majorTickUnit="1.0" max="5.0" min="1.0" minorTickCount="0" prefHeight="42.0" prefWidth="560.0" showTickLabels="true" showTickMarks="true" snapToTicks="true" />
+                     </children>
+                  </VBox>
+               </children>
+            </VBox>
+         </center>
+         <bottom>
+            <HBox alignment="BASELINE_RIGHT" prefHeight="100.0" prefWidth="499.0" spacing="10.0" BorderPane.alignment="CENTER">
+               <children>
+                  <Button cancelButton="true" mnemonicParsing="false" onAction="#close" text="Annuler" />
+                  <Button defaultButton="true" mnemonicParsing="false" onAction="#apply" text="Appliquer" />
+               </children>
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="30.0" />
+               </padding>
+            </HBox>
+         </bottom>
+      </BorderPane>
+   </children>
+   <padding>
+      <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+   </padding>
+</VBox>
